@@ -21,6 +21,7 @@
         <a href="https://github.com/terminaldave/open-interface-kit">View on GitHub</a>
         <a href="components/buttons/README.md">Button docs</a>
         <a href="components/inputs/README.md">Input docs</a>
+        <a href="components/selection-controls/README.md">Selection controls docs</a>
       </div>
     </section>
 
@@ -83,6 +84,49 @@
         </div>
       </div>
       <a class="code-link" href="components/inputs/README.md">Explore input field documentation →</a>
+    </section>
+    <section class="component-section" aria-labelledby="selection-title">
+      <div class="section-heading">
+        <h2 id="selection-title">03 / Checkbox &amp; Radio</h2>
+        <p class="section-note">Choice groups and states</p>
+      </div>
+      <div class="component-card">
+        <div class="demo-row">
+          <div class="selection-demo-grid">
+            <fieldset class="oik-choice-group">
+              <legend class="oik-choice-group__legend">Email preferences</legend>
+              <label class="oik-choice">
+                <input class="oik-choice__control" type="checkbox" name="showcase-updates" value="product">
+                <span class="oik-choice__content"><span class="oik-choice__label">Product updates</span><span class="oik-choice__hint">News about new features.</span></span>
+              </label>
+              <label class="oik-choice">
+                <input class="oik-choice__control" type="checkbox" name="showcase-updates" value="tips" checked>
+                <span class="oik-choice__content"><span class="oik-choice__label">Tips and resources</span><span class="oik-choice__hint">Ideas to help you get more from the product.</span></span>
+              </label>
+              <label class="oik-choice">
+                <input class="oik-choice__control" type="checkbox" disabled>
+                <span class="oik-choice__content"><span class="oik-choice__label">Special offers</span><span class="oik-choice__hint">Currently unavailable.</span></span>
+              </label>
+            </fieldset>
+            <fieldset class="oik-choice-group">
+              <legend class="oik-choice-group__legend">Choose a plan</legend>
+              <label class="oik-choice">
+                <input class="oik-choice__control" type="radio" name="showcase-plan" value="starter" checked>
+                <span class="oik-choice__content"><span class="oik-choice__label">Starter</span><span class="oik-choice__hint">For personal projects.</span></span>
+              </label>
+              <label class="oik-choice">
+                <input class="oik-choice__control" type="radio" name="showcase-plan" value="team">
+                <span class="oik-choice__content"><span class="oik-choice__label">Team</span><span class="oik-choice__hint">For collaborative work.</span></span>
+              </label>
+              <label class="oik-choice">
+                <input class="oik-choice__control" type="radio" name="showcase-plan" value="enterprise" disabled>
+                <span class="oik-choice__content"><span class="oik-choice__label">Enterprise</span><span class="oik-choice__hint">Currently unavailable.</span></span>
+              </label>
+            </fieldset>
+          </div>
+        </div>
+      </div>
+      <a class="code-link" href="components/selection-controls/README.md">Explore checkbox and radio documentation →</a>
     </section>
   </main>
   <footer class="site-footer">
