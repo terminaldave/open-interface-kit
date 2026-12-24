@@ -1,0 +1,16 @@
+/* Open Interface Kit — Selection Controls */
+.oik-choice-group { display: grid; gap: 18px; margin: 0; padding: 0; border: 0; }
+.oik-choice-group__legend { margin-bottom: 4px; color: #171717; font-size: .95rem; font-weight: 650; }
+.oik-choice { display: grid; grid-template-columns: 18px minmax(0, 1fr); align-items: start; gap: 11px; color: #242424; cursor: pointer; }
+.oik-choice__control { width: 18px; height: 18px; margin: 2px 0 0; accent-color: #171717; cursor: pointer; }
+.oik-choice__control:focus-visible { outline: 3px solid #a5b4fc; outline-offset: 3px; }
+.oik-choice__control:disabled { cursor: not-allowed; }
+.oik-choice:has(.oik-choice__control:disabled) { color: #92928e; cursor: not-allowed; }
+.oik-choice__content { display: grid; gap: 4px; }
+.oik-choice__label { font-size: .92rem; font-weight: 550; line-height: 1.4; }
+.oik-choice__hint { margin: 0; color: #777773; font-size: .82rem; line-height: 1.5; }
+.oik-choice-group__error { margin: 0; color: #b42318; font-size: .84rem; line-height: 1.5; }
+.oik-choice-group [aria-invalid="true"] { outline: 2px solid #b42318; outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) {
+  .oik-choice__control { transition: outline-offset 120ms ease; }
+}
