@@ -1,0 +1,61 @@
+<!-- Checkbox group -->
+<fieldset class="oik-choice-group">
+  <legend class="oik-choice-group__legend">Email preferences</legend>
+  <label class="oik-choice">
+    <input class="oik-choice__control" type="checkbox" name="updates" value="product">
+    <span class="oik-choice__content">
+      <span class="oik-choice__label">Product updates</span>
+      <span class="oik-choice__hint">Occasional news about new features.</span>
+    </span>
+  </label>
+  <label class="oik-choice">
+    <input class="oik-choice__control" type="checkbox" name="updates" value="tips" checked>
+    <span class="oik-choice__content">
+      <span class="oik-choice__label">Tips and resources</span>
+      <span class="oik-choice__hint">Ideas to help you get more from the product.</span>
+    </span>
+  </label>
+  <label class="oik-choice">
+    <input class="oik-choice__control" type="checkbox" name="updates" value="offers" disabled>
+    <span class="oik-choice__content">
+      <span class="oik-choice__label">Special offers</span>
+      <span class="oik-choice__hint">Currently unavailable.</span>
+    </span>
+  </label>
+</fieldset>
+
+<!-- Radio group -->
+<fieldset class="oik-choice-group">
+  <legend class="oik-choice-group__legend">Choose a plan</legend>
+  <label class="oik-choice">
+    <input class="oik-choice__control" type="radio" name="plan" value="starter" checked>
+    <span class="oik-choice__content">
+      <span class="oik-choice__label">Starter</span>
+      <span class="oik-choice__hint">For personal projects and experiments.</span>
+    </span>
+  </label>
+  <label class="oik-choice">
+    <input class="oik-choice__control" type="radio" name="plan" value="team">
+    <span class="oik-choice__content">
+      <span class="oik-choice__label">Team</span>
+      <span class="oik-choice__hint">For collaborative work.</span>
+    </span>
+  </label>
+  <label class="oik-choice">
+    <input class="oik-choice__control" type="radio" name="plan" value="enterprise" disabled>
+    <span class="oik-choice__content">
+      <span class="oik-choice__label">Enterprise</span>
+      <span class="oik-choice__hint">Currently unavailable.</span>
+    </span>
+  </label>
+</fieldset>
+
+<!-- Invalid group: connect the message with aria-describedby -->
+<fieldset class="oik-choice-group" aria-describedby="contact-error">
+  <legend class="oik-choice-group__legend">Preferred contact method</legend>
+  <label class="oik-choice">
+    <input class="oik-choice__control" type="radio" name="contact" value="email" aria-invalid="true">
+    <span class="oik-choice__content"><span class="oik-choice__label">Email</span></span>
+  </label>
+  <p class="oik-choice-group__error" id="contact-error">Choose a contact method to continue.</p>
+</fieldset>
