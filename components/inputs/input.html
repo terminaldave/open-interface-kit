@@ -1,0 +1,29 @@
+<!-- Open Interface Kit — Input examples. Include input.css first. -->
+<div class="oik-field">
+  <label class="oik-field__label" for="email">Email address</label>
+  <input class="oik-field__control" id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" aria-describedby="email-hint">
+  <p class="oik-field__hint" id="email-hint">We'll only use this to contact you about your account.</p>
+</div>
+
+<div class="oik-field">
+  <label class="oik-field__label" for="full-name">Full name</label>
+  <input class="oik-field__control" id="full-name" name="name" type="text" placeholder="Your name" autocomplete="name">
+</div>
+
+<div class="oik-field">
+  <label class="oik-field__label" for="password">Password</label>
+  <input class="oik-field__control" id="password" name="password" type="password" autocomplete="new-password" aria-invalid="true" aria-describedby="password-error">
+  <p class="oik-field__error" id="password-error">Use at least 8 characters.</p>
+</div>
+
+<div class="oik-field">
+  <label class="oik-field__label" for="message">Message</label>
+  <textarea class="oik-field__control oik-field__control--textarea" id="message" name="message" placeholder="Write your message..."></textarea>
+  <p class="oik-field__hint">A short note is enough.</p>
+</div>
+
+<div class="oik-field">
+  <label class="oik-field__label" for="account-id">Account ID</label>
+  <input class="oik-field__control" id="account-id" name="account-id" type="text" value="OI-2048" disabled>
+  <p class="oik-field__hint">This field can't be changed.</p>
+</div>
