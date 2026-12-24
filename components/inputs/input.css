@@ -1,0 +1,14 @@
+/* Open Interface Kit — Input. Framework-agnostic form field styles. */
+.oik-field { display: grid; gap: .5rem; width: 100%; color: #171717; font: inherit; }
+.oik-field__label { font-size: .875rem; font-weight: 600; line-height: 1.4; }
+.oik-field__control { width: 100%; min-height: 2.875rem; padding: .75rem .875rem; border: 1px solid #d4d4d4; border-radius: .7rem; background: #fff; color: #171717; font: inherit; font-size: .9375rem; line-height: 1.4; transition: border-color 160ms ease, box-shadow 160ms ease, background-color 160ms ease; }
+.oik-field__control::placeholder { color: #92928d; opacity: 1; }
+.oik-field__control:hover:not(:disabled):not([aria-invalid="true"]) { border-color: #a3a3a3; }
+.oik-field__control:focus-visible { border-color: #555; outline: 3px solid #8b9cff; outline-offset: 2px; }
+.oik-field__hint { margin: 0; color: #73736e; font-size: .8125rem; line-height: 1.5; }
+.oik-field__control:disabled { background: #f1f1f1; color: #858580; cursor: not-allowed; }
+.oik-field__control[aria-invalid="true"] { border-color: #c43d3d; }
+.oik-field__control[aria-invalid="true"]:focus-visible { outline-color: #e6a0a0; }
+.oik-field__error { margin: 0; color: #b42318; font-size: .8125rem; line-height: 1.5; }
+.oik-field__control--textarea { min-height: 7rem; resize: vertical; }
+@media (prefers-reduced-motion: reduce) { .oik-field__control { transition: none; } }
