@@ -1,0 +1,38 @@
+/* Open Interface Kit — Button. Framework-agnostic styles. */
+.oik-button {
+  --oik-button-bg: #171717;
+  --oik-button-color: #fff;
+  --oik-button-border: transparent;
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  min-height: 2.75rem;
+  padding: .75rem 1.125rem;
+  border: 1px solid var(--oik-button-border);
+  border-radius: .75rem;
+  background: var(--oik-button-bg);
+  color: var(--oik-button-color);
+  font: inherit;
+  font-size: .9375rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.oik-button:hover:not(:disabled) { filter: brightness(.92); }
+.oik-button:active:not(:disabled) { transform: translateY(1px); }
+.oik-button:focus-visible { outline: 3px solid #8b9cff; outline-offset: 3px; }
+.oik-button:disabled, .oik-button[aria-disabled="true"] { opacity: .48; cursor: not-allowed; transform: none; }
+.oik-button--primary { --oik-button-bg: #171717; --oik-button-color: #fff; --oik-button-border: #171717; }
+.oik-button--secondary { --oik-button-bg: #f1f1f1; --oik-button-color: #171717; --oik-button-border: #f1f1f1; }
+.oik-button--outline { --oik-button-bg: transparent; --oik-button-color: #171717; --oik-button-border: #d4d4d4; }
+.oik-button--outline:hover:not(:disabled) { background: #f7f7f7; filter: none; }
+.oik-button--small { min-height: 2.25rem; padding: .5625rem .875rem; border-radius: .625rem; font-size: .8125rem; }
+.oik-button--large { min-height: 3.25rem; padding: .9375rem 1.375rem; border-radius: .875rem; font-size: 1rem; }
+.oik-button--full { width: 100%; }
+@media (prefers-reduced-motion: reduce) { .oik-button { transition: none; } }
