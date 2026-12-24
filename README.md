@@ -10,6 +10,7 @@ The goal is simple: make well-crafted interface patterns easier to use, adapt, a
 | --- | --- | --- |
 | [Button](components/buttons/README.md) | Available | Variants, sizes, disabled state |
 | [Input Field](components/inputs/README.md) | Available | Labels, hints, validation, disabled state |
+| [Checkbox & Radio](components/selection-controls/README.md) | Available | Choice groups, checked states, disabled states |
 
 ## Getting started
 
@@ -31,6 +32,11 @@ No framework or build step is required.
 - [Documentation](components/inputs/README.md)
 - [HTML examples](components/inputs/input.html)
 - [Stylesheet](components/inputs/input.css)
+
+### Checkbox & Radio
+- [Documentation](components/selection-controls/README.md)
+- [HTML examples](components/selection-controls/selection-controls.html)
+- [Stylesheet](components/selection-controls/selection-controls.css)
 
 See [index.html](index.html) for the visual component showcase.
 
