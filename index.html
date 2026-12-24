@@ -19,9 +19,11 @@
       <p class="hero-copy">A collection of reusable, accessible, and responsive interface components. Built to be easy to understand, copy, and make your own.</p>
       <div class="hero-links">
         <a href="https://github.com/terminaldave/open-interface-kit">View on GitHub</a>
-        <a href="components/buttons/README.md">Read the button docs</a>
+        <a href="components/buttons/README.md">Button docs</a>
+        <a href="components/inputs/README.md">Input docs</a>
       </div>
     </section>
+
     <section class="component-section" aria-labelledby="button-title">
       <div class="section-heading">
         <h2 id="button-title">01 / Button</h2>
@@ -46,7 +48,41 @@
           <button class="oik-button oik-button--primary" type="button" disabled>Disabled</button>
         </div>
       </div>
-      <a class="code-link" href="components/buttons/README.md">Explore the component documentation →</a>
+      <a class="code-link" href="components/buttons/README.md">Explore button documentation →</a>
+    </section>
+
+    <section class="component-section" aria-labelledby="input-title">
+      <div class="section-heading">
+        <h2 id="input-title">02 / Input Field</h2>
+        <p class="section-note">Labels, helper text, and validation</p>
+      </div>
+      <div class="component-card">
+        <div class="demo-row">
+          <div class="input-demo-grid">
+            <div class="oik-field">
+              <label class="oik-field__label" for="demo-name">Full name</label>
+              <input class="oik-field__control" id="demo-name" name="demo-name" type="text" placeholder="Your name" autocomplete="name">
+              <p class="oik-field__hint">Enter your first and last name.</p>
+            </div>
+            <div class="oik-field">
+              <label class="oik-field__label" for="demo-email">Email address</label>
+              <input class="oik-field__control" id="demo-email" name="demo-email" type="email" placeholder="you@example.com" autocomplete="email">
+              <p class="oik-field__hint">Use an address you can access.</p>
+            </div>
+            <div class="oik-field">
+              <label class="oik-field__label" for="demo-password">Password</label>
+              <input class="oik-field__control" id="demo-password" name="demo-password" type="password" aria-invalid="true" aria-describedby="demo-password-error" value="short">
+              <p class="oik-field__error" id="demo-password-error">Use at least 8 characters.</p>
+            </div>
+            <div class="oik-field">
+              <label class="oik-field__label" for="demo-disabled">Disabled field</label>
+              <input class="oik-field__control" id="demo-disabled" type="text" value="Not editable" disabled>
+              <p class="oik-field__hint">This field is currently unavailable.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="code-link" href="components/inputs/README.md">Explore input field documentation →</a>
     </section>
   </main>
   <footer class="site-footer">
