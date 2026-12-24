@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A growing collection of reusable, accessible UI components for the web.">
+  <title>Open Interface Kit — Components for the web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./">open-interface-kit</a>
+    <span class="header-note">Open source · HTML + CSS</span>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">A small, growing UI library</p>
+      <h1 id="page-title">Good interfaces start with good details.</h1>
+      <p class="hero-copy">A collection of reusable, accessible, and responsive interface components. Built to be easy to understand, copy, and make your own.</p>
+      <div class="hero-links">
+        <a href="https://github.com/terminaldave/open-interface-kit">View on GitHub</a>
+        <a href="components/buttons/README.md">Read the button docs</a>
+      </div>
+    </section>
+    <section class="component-section" aria-labelledby="button-title">
+      <div class="section-heading">
+        <h2 id="button-title">01 / Button</h2>
+        <p class="section-note">Variants, sizes, and states</p>
+      </div>
+      <div class="component-card">
+        <div class="demo-row">
+          <p class="demo-label">Variants</p>
+          <button class="oik-button oik-button--primary" type="button">Primary action</button>
+          <button class="oik-button oik-button--secondary" type="button">Secondary</button>
+          <button class="oik-button oik-button--outline" type="button">Outline</button>
+        </div>
+        <div class="demo-row">
+          <p class="demo-label">Sizes</p>
+          <button class="oik-button oik-button--primary oik-button--small" type="button">Small</button>
+          <button class="oik-button oik-button--primary" type="button">Medium</button>
+          <button class="oik-button oik-button--primary oik-button--large" type="button">Large</button>
+        </div>
+        <div class="demo-row">
+          <p class="demo-label">States</p>
+          <button class="oik-button oik-button--primary" type="button">Default</button>
+          <button class="oik-button oik-button--primary" type="button" disabled>Disabled</button>
+        </div>
+      </div>
+      <a class="code-link" href="components/buttons/README.md">Explore the component documentation →</a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <span>Open Interface Kit</span>
+    <span>Made for the open web.</span>
+  </footer>
+</body>
+</html>
