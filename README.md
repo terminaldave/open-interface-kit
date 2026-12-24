@@ -6,31 +6,37 @@ The goal is simple: make well-crafted interface patterns easier to use, adapt, a
 
 ## Components
 
-| Component | Status | Variants |
+| Component | Status | Includes |
 | --- | --- | --- |
-| Button | Available | Primary, secondary, outline; small, medium, large |
+| [Button](components/buttons/README.md) | Available | Variants, sizes, disabled state |
+| [Input Field](components/inputs/README.md) | Available | Labels, hints, validation, disabled state |
 
 ## Getting started
 
 1. Browse the component folders in `components/`.
 2. Copy the HTML pattern into your project.
 3. Add the component stylesheet to your page.
-4. Customize the CSS variables or component styles to fit your interface.
+4. Customize the styles to fit your interface.
 
-No framework or build step is required for the current components.
+No framework or build step is required.
 
-## Button
+## Component files
 
-The first component includes three visual variants, three sizes, and examples of disabled and full-width buttons.
+### Button
+- [Documentation](components/buttons/README.md)
+- [HTML examples](components/buttons/button.html)
+- [Stylesheet](components/buttons/button.css)
 
-- [Button documentation](components/buttons/README.md)
-- [Button HTML example](components/buttons/button.html)
-- [Button stylesheet](components/buttons/button.css)
-- [Live component showcase](index.html)
+### Input Field
+- [Documentation](components/inputs/README.md)
+- [HTML examples](components/inputs/input.html)
+- [Stylesheet](components/inputs/input.css)
+
+See [index.html](index.html) for the visual component showcase.
 
 ## Principles
 
-- **Accessible by default:** semantic HTML, visible keyboard focus, and native disabled behavior.
+- **Accessible by default:** semantic HTML, visible keyboard focus, and useful labels.
 - **Responsive:** components should work across screen sizes.
 - **Framework-agnostic:** use the HTML and CSS in any stack.
 - **Practical:** keep the code readable and easy to adapt.
